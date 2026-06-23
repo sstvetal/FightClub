@@ -1,0 +1,3 @@
+C:/Users/Vitalik/Desktop/FightClub/build/CMakeFiles/FightClubGame.dir
+C:/Users/Vitalik/Desktop/FightClub/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Vitalik/Desktop/FightClub/build/CMakeFiles/ZERO_CHECK.dir
